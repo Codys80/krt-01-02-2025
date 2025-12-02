@@ -1,0 +1,7 @@
+kartkówka PrAM 1,Na zajęciach będzie kartkówka z Pracowni aplikacji mobilnych jako zadanie będzie przygotowanie aplikacji do zarzadzania terminami, 1.12.2025 00:00:00, 11:35
+kartkówka PrAM 2,Na zajęciach będzie kartkówka z Pracowni aplikacji mobilnych jako zadanie będzie przygotowanie aplikacji do zarzadzania terminami, 1.12.2025 00:00:00, 11:35
+kartkówka PrAM 3,Na zajęciach będzie kartkówka z Pracowni aplikacji mobilnych jako zadanie będzie przygotowanie aplikacji do zarzadzania terminami, 1.12.2025 00:00:00, 11:35
+NOWY 3,Nowe, 1.12.2025 00:00:00, 11:35
+NOWY 4,Nowe, 1.12.2025 00:00:00, 11:35
+NOWY 5,Nowe, 1.12.2025 00:00:00, 11:35
+NOWY 6,Nowe, 1.12.2025 00:00:00, 11:35
